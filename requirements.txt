@@ -1,0 +1,9 @@
+openai
+python-dotenv
+pymupdf
+faiss-cpu
+pandas
+numpy
+tiktoken
+gradio==6.2.0
+

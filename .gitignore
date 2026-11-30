@@ -1,0 +1,21 @@
+# Secretos y entornos
+.env
+*.env
+.env.*
+*.key
+*.pem
+secrets*
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Datos privados de EMPRESA y partners (no se publican)
+data/
+CNP/
+*.pdf
+CAMBIOS.md
+pruebas/reporte_pdf.csv
+pruebas/confirmados_pdf.json
